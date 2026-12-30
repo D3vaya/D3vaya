@@ -314,6 +314,7 @@ function neofetch({ year, user }) {
     ["user", `${PROFILE.alias}@github`],
     ["role", `${PROFILE.role} @ ${PROFILE.company}`],
     ["creator", "carcassonne-latam.com"],
+    ["", "carca.news · carca.studio"], // continuation of "creator": one line would overflow the card
     ["host", PROFILE.location],
     ["uptime", `${year - PROFILE.codingSince} years writing code (since ${PROFILE.codingSince})`],
     ["shell", PROFILE.shell],
